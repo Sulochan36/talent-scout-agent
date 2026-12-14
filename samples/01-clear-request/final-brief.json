@@ -1,0 +1,130 @@
+{
+    "title": "Talent Market Brief",
+    "summary": "This hiring market brief analyzes 4 job postings (short of the 100-posting target) for Full Stack Developer roles. Due to the limited data volume (4% coverage) and lack of disclosed salary figures, insights carry low statistical confidence. Observations indicate demand spanning junior to senior roles with React being the most frequently cited skill.",
+    "marketOverview": {
+        "postingsAnalysed": 4,
+        "targetPostings": 100,
+        "targetReached": false,
+        "recentPostings": 4
+    },
+    "insights": [
+        {
+            "text": "Full Stack Developer roles dominate the available postings, spanning junior to senior seniority levels and diverse tech stacks like Java/React and ASP.NET/React.",
+            "confidence": "low",
+            "evidence": "4 postings"
+        },
+        {
+            "text": "React is the most prominent skill requested among the analyzed postings (50% frequency).",
+            "confidence": "low",
+            "evidence": "2 postings"
+        },
+        {
+            "text": "There is 0% salary disclosure in the analyzed dataset.",
+            "confidence": "low",
+            "evidence": "4 postings"
+        }
+    ],
+    "demandAnalysis": {
+        "jobTitles": [
+            {
+                "title": "ASP.NET and React Developer",
+                "count": 1
+            },
+            {
+                "title": "Full Stack Developer (Java / React) W2 USA",
+                "count": 1
+            },
+            {
+                "title": "Sr. Full Stack Developer",
+                "count": 1
+            },
+            {
+                "title": "Junior Full Stack Developer",
+                "count": 1
+            }
+        ],
+        "locations": [
+            {
+                "location": "State Farm, Arlington County",
+                "count": 1
+            },
+            {
+                "location": "US",
+                "count": 1
+            },
+            {
+                "location": "West Hollywood, Broward County",
+                "count": 1
+            },
+            {
+                "location": "Indianapolis, Marion County",
+                "count": 1
+            }
+        ],
+        "topEmployers": [
+            "REQT Consulting LLCREQT Consulting LLC",
+            "Kani Solutions",
+            "Randstad Digital",
+            "Meyer Distributing"
+        ]
+    },
+    "skillsAnalysis": [
+        {
+            "skill": "React",
+            "postings": 2,
+            "percentage": 50,
+            "confidence": "low"
+        },
+        {
+            "skill": "Java",
+            "postings": 1,
+            "percentage": 25,
+            "confidence": "low"
+        },
+        {
+            "skill": "SQL",
+            "postings": 1,
+            "percentage": 25,
+            "confidence": "low"
+        }
+    ],
+    "salaryAnalysis": {
+        "comparableSalaryDisclosures": 0,
+        "salaryDisclosureRate": 0,
+        "currency": null,
+        "period": "annual",
+        "median": null,
+        "percentile25": null,
+        "percentile75": null,
+        "confidence": "low"
+    },
+    "recommendations": {
+        "suggestedJobTitle": "Full Stack Developer",
+        "salaryBand": {
+            "minimum": null,
+            "maximum": null
+        },
+        "topSkills": [
+            "React",
+            "Java",
+            "SQL"
+        ]
+    },
+    "hiringOutlook": {
+        "status": "Competitive",
+        "description": "Based on a limited sample of 4 analyzed postings across diverse locations and varied tech stacks (including ASP.NET, Java, and React), the hiring market exhibits fragmented demand and low data coverage (4% of target), resulting in low-confidence observations."
+    },
+    "runNotes": {
+        "questionsAsked": [],
+        "answersGiven": {},
+        "assumptions": [
+            "Skill frequency is based on a predefined list of known skills.",
+            "Salary statistics include only postings with comparable annual salary data and a single known currency."
+        ],
+        "dataLimitations": [
+            "Only 4 postings were analysed against a target of 100.",
+            "No comparable annual salary data was available."
+        ]
+    },
+    "generatedBy": "Talent Market Scout Agent"
+}

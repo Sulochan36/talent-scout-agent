@@ -1,0 +1,545 @@
+{
+    "title": "Talent Market Brief",
+    "summary": "A comprehensive analysis of 110 software engineering job postings across Texas indicates a competitive hiring market with a diverse distribution of titles, top employers such as Judge Group and Housecall Pro, and a heavy emphasis on core languages like Java and Python. Salary data was unavailable across all analyzed listings.",
+    "marketOverview": {
+        "postingsAnalysed": 110,
+        "targetPostings": 100,
+        "targetReached": true,
+        "recentPostings": 110
+    },
+    "insights": [
+        {
+            "text": "The hiring market shows strong activity with 110 total postings analyzed across Texas, successfully meeting the target sample size.",
+            "confidence": "high",
+            "evidence": "110 postings"
+        },
+        {
+            "text": "Java and Python are the most frequently cited technical skills in the analyzed postings.",
+            "confidence": "medium",
+            "evidence": "14 postings"
+        },
+        {
+            "text": "Salary transparency is currently absent in the analyzed dataset, with 0% of postings disclosing compensation details.",
+            "confidence": "low",
+            "evidence": "0 postings"
+        }
+    ],
+    "demandAnalysis": {
+        "jobTitles": [
+            {
+                "title": "Software Engineer",
+                "count": 8
+            },
+            {
+                "title": "Software Developer",
+                "count": 8
+            },
+            {
+                "title": "Wireless Software Engineer",
+                "count": 4
+            },
+            {
+                "title": "Senior Software Developer",
+                "count": 4
+            },
+            {
+                "title": "Backend Software Developer",
+                "count": 4
+            },
+            {
+                "title": "Architect Software Engineer",
+                "count": 3
+            },
+            {
+                "title": "Staff Software Engineer",
+                "count": 3
+            },
+            {
+                "title": "Senior Software Engineer",
+                "count": 3
+            },
+            {
+                "title": "Senior Staff Software Engineer",
+                "count": 3
+            },
+            {
+                "title": "Software Developer-Equipment",
+                "count": 3
+            },
+            {
+                "title": "Confluent - Staff Software Engineer - Infrastructure",
+                "count": 2
+            },
+            {
+                "title": "Principal Software Engineer",
+                "count": 2
+            },
+            {
+                "title": "Flight Software Engineer",
+                "count": 2
+            },
+            {
+                "title": "Sr Manager of Software Engineering - Java / AI",
+                "count": 2
+            },
+            {
+                "title": "Software Development Instructor",
+                "count": 2
+            },
+            {
+                "title": "Software Development Engineer in Test",
+                "count": 2
+            },
+            {
+                "title": "Software Developer - Senior",
+                "count": 2
+            },
+            {
+                "title": "Software Developer 2",
+                "count": 2
+            },
+            {
+                "title": "Confluent Senior Software Engineer II, Secure Compute",
+                "count": 1
+            },
+            {
+                "title": "Software Engineering Supervisor",
+                "count": 1
+            },
+            {
+                "title": "Java Software Engineer",
+                "count": 1
+            },
+            {
+                "title": "3D Software Engineer",
+                "count": 1
+            },
+            {
+                "title": "Software Engineer (Starship)",
+                "count": 1
+            },
+            {
+                "title": "Specialist, Software Engineer",
+                "count": 1
+            },
+            {
+                "title": "Senior Software Engineer, Orchestration",
+                "count": 1
+            },
+            {
+                "title": "Full-Stack Software Engineer",
+                "count": 1
+            },
+            {
+                "title": "Software Engineering Technical Lead",
+                "count": 1
+            },
+            {
+                "title": "Software Engineer III",
+                "count": 1
+            },
+            {
+                "title": "Software Engineer Lead",
+                "count": 1
+            },
+            {
+                "title": "Lead Software Engineer",
+                "count": 1
+            },
+            {
+                "title": "LabVIEW Software Engineer",
+                "count": 1
+            },
+            {
+                "title": "Sr Software Engineer",
+                "count": 1
+            },
+            {
+                "title": "AWS Software Engineer",
+                "count": 1
+            },
+            {
+                "title": "Software Engineer, Flight Software (Starship)",
+                "count": 1
+            },
+            {
+                "title": "Software Engineer, Design Software (Starship)",
+                "count": 1
+            },
+            {
+                "title": "Lead, Software Engineering (Embedded)",
+                "count": 1
+            },
+            {
+                "title": "Software Engineer (Mid-Level)",
+                "count": 1
+            },
+            {
+                "title": "Specialist, Software Engineering (Embedded)",
+                "count": 1
+            },
+            {
+                "title": "Mid-Level Software Engineer",
+                "count": 1
+            },
+            {
+                "title": "Mid/Senior Level Robotics Software Engineer",
+                "count": 1
+            },
+            {
+                "title": "Senior Software Engineer, Foundational Data Engineering - NYC / Houston, TX- Systematic Quant Fund",
+                "count": 1
+            },
+            {
+                "title": "SDET- Software Developer Engineer Test - Mid-Level",
+                "count": 1
+            },
+            {
+                "title": "Backend Engineer",
+                "count": 1
+            },
+            {
+                "title": "Staff Backend Engineer",
+                "count": 1
+            },
+            {
+                "title": "Backend Software Engineer",
+                "count": 1
+            },
+            {
+                "title": "LTG - Software Engineer II",
+                "count": 1
+            },
+            {
+                "title": "Frontend Developer (React) - Assistant Vice President",
+                "count": 1
+            },
+            {
+                "title": "Software Development Training Facilitator",
+                "count": 1
+            },
+            {
+                "title": "Software Developer (Training Program)",
+                "count": 1
+            },
+            {
+                "title": "Software Development Engineer In Test",
+                "count": 1
+            },
+            {
+                "title": "Software Development Career Training Program",
+                "count": 1
+            },
+            {
+                "title": "Software Developers",
+                "count": 1
+            },
+            {
+                "title": "Software Developer 3",
+                "count": 1
+            },
+            {
+                "title": "Wireless Software Developer",
+                "count": 1
+            },
+            {
+                "title": "Senior Manager, Software Development & Engineering",
+                "count": 1
+            },
+            {
+                "title": "Contract Senior .NET Software Developer",
+                "count": 1
+            },
+            {
+                "title": "Software Development Engineer in Test (SDET)",
+                "count": 1
+            },
+            {
+                "title": "Senior Manager, Software Development & Engineering Lead (PL)",
+                "count": 1
+            },
+            {
+                "title": "Senior Software Development Engineer in Test (SDET)",
+                "count": 1
+            },
+            {
+                "title": "Platform Engineer - Software Developer - Hybrid in TX",
+                "count": 1
+            },
+            {
+                "title": "Early Career NASA Spacecraft Flight Software Development Engineer",
+                "count": 1
+            },
+            {
+                "title": "Software/Data Developer",
+                "count": 1
+            },
+            {
+                "title": "Senior VoIP Software Developer / Real-Time Communications Engineer",
+                "count": 1
+            },
+            {
+                "title": "Software Development Lead",
+                "count": 1
+            },
+            {
+                "title": "Jr Software Developer",
+                "count": 1
+            },
+            {
+                "title": "Sr. Software Developer",
+                "count": 1
+            },
+            {
+                "title": "Junior Software Developer",
+                "count": 1
+            },
+            {
+                "title": "Software Developer II",
+                "count": 1
+            },
+            {
+                "title": "Software Development Engineer",
+                "count": 1
+            }
+        ],
+        "locations": [
+            {
+                "location": "Bee Cave, Travis County",
+                "count": 16
+            },
+            {
+                "location": "Highland Park, Dallas",
+                "count": 16
+            },
+            {
+                "location": "Trammells, Harris County",
+                "count": 10
+            },
+            {
+                "location": "Austin, Travis County",
+                "count": 7
+            },
+            {
+                "location": "Irving, Dallas",
+                "count": 7
+            },
+            {
+                "location": "Plano, Collin County",
+                "count": 7
+            },
+            {
+                "location": "South Lake, Tarrant County",
+                "count": 7
+            },
+            {
+                "location": "Dallas, Texas",
+                "count": 3
+            },
+            {
+                "location": "Richardson, Dallas",
+                "count": 3
+            },
+            {
+                "location": "Fort Worth, Tarrant County",
+                "count": 3
+            },
+            {
+                "location": "Houston, Harris County",
+                "count": 3
+            },
+            {
+                "location": "San Antonio, Bexar County",
+                "count": 3
+            },
+            {
+                "location": "Fort Sam Houston, Bexar County",
+                "count": 2
+            },
+            {
+                "location": "Texas, US",
+                "count": 2
+            },
+            {
+                "location": "Dessau, Travis County",
+                "count": 2
+            },
+            {
+                "location": "Grand Prairie, Dallas",
+                "count": 2
+            },
+            {
+                "location": "Fairview, Collin County",
+                "count": 1
+            },
+            {
+                "location": "The Colony, Denton County",
+                "count": 1
+            },
+            {
+                "location": "Bastrop, Bastrop County",
+                "count": 1
+            },
+            {
+                "location": "Greenville, Hunt County",
+                "count": 1
+            },
+            {
+                "location": "Westlake, Denton County",
+                "count": 1
+            },
+            {
+                "location": "Bedford, Tarrant County",
+                "count": 1
+            },
+            {
+                "location": "Millheim, Austin County",
+                "count": 1
+            },
+            {
+                "location": "Amarillo, Potter County",
+                "count": 1
+            },
+            {
+                "location": "Old Sixth Ward, Houston",
+                "count": 1
+            },
+            {
+                "location": "Addison, Dallas",
+                "count": 1
+            },
+            {
+                "location": "Northlake, Denton County",
+                "count": 1
+            },
+            {
+                "location": "Balcones, Travis County",
+                "count": 1
+            },
+            {
+                "location": "Terrell Hills, Bexar County",
+                "count": 1
+            },
+            {
+                "location": "Cedar Hill, Dallas",
+                "count": 1
+            },
+            {
+                "location": "Galena Park, Harris County",
+                "count": 1
+            },
+            {
+                "location": "Lubbock, Lubbock County",
+                "count": 1
+            },
+            {
+                "location": "Murphy, Collin County",
+                "count": 1
+            }
+        ],
+        "topEmployers": [
+            "Judge Group, Inc.",
+            "Housecall Pro",
+            "Year Up United",
+            "dbt Labs",
+            "Charles Schwab",
+            "Apex Systems",
+            "Robert Half",
+            "Maximus",
+            "IBM",
+            "Jobot"
+        ]
+    },
+    "skillsAnalysis": [
+        {
+            "skill": "Java",
+            "postings": 8,
+            "percentage": 7.3,
+            "confidence": "medium"
+        },
+        {
+            "skill": "Python",
+            "postings": 6,
+            "percentage": 5.5,
+            "confidence": "medium"
+        },
+        {
+            "skill": "JavaScript",
+            "postings": 3,
+            "percentage": 2.7,
+            "confidence": "low"
+        },
+        {
+            "skill": "AWS",
+            "postings": 3,
+            "percentage": 2.7,
+            "confidence": "low"
+        },
+        {
+            "skill": "React",
+            "postings": 2,
+            "percentage": 1.8,
+            "confidence": "low"
+        },
+        {
+            "skill": "TypeScript",
+            "postings": 1,
+            "percentage": 0.9,
+            "confidence": "low"
+        },
+        {
+            "skill": "SQL",
+            "postings": 1,
+            "percentage": 0.9,
+            "confidence": "low"
+        }
+    ],
+    "salaryAnalysis": {
+        "comparableSalaryDisclosures": 0,
+        "salaryDisclosureRate": 0,
+        "currency": null,
+        "period": "annual",
+        "median": null,
+        "percentile25": null,
+        "percentile75": null,
+        "confidence": "low"
+    },
+    "recommendations": {
+        "suggestedJobTitle": "Software Engineer",
+        "salaryBand": {
+            "minimum": null,
+            "maximum": null
+        },
+        "topSkills": [
+            "Java",
+            "Python",
+            "JavaScript",
+            "AWS",
+            "React"
+        ]
+    },
+    "hiringOutlook": {
+        "status": "Competitive",
+        "description": "Active market with 110 job postings analyzed across multiple Texas regions, featuring a mix of general software engineering and specialized technical roles."
+    },
+    "runNotes": {
+        "questionsAsked": [
+            "What specific engineering discipline are you hiring for (e.g., Software, Mechanical, Civil)?",
+            "Which city or region in Texas are you targeting for this role?"
+        ],
+        "answersGiven": {
+            "role": "Software Engineer",
+            "location": "Texas",
+            "seniority": "Mid-level",
+            "workType": "any"
+        },
+        "assumptions": [
+            "Skill frequency is based on a predefined list of known skills.",
+            "Salary statistics include only postings with comparable annual salary data and a single known currency."
+        ],
+        "dataLimitations": [
+            "No comparable annual salary data was available."
+        ]
+    },
+    "generatedBy": "Talent Market Scout Agent"
+}
